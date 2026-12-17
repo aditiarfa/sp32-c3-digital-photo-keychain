@@ -3,7 +3,6 @@
 #include <SPI.h>
 #include "birthday_photos.h"
 
-// Wiring ESP32-C3 Super Mini -> TFT ST7735S
 #define TFT_CS   7
 #define TFT_DC   1
 #define TFT_RST  3
@@ -55,7 +54,7 @@ void showLove() {
 void setup() {
   SPI.begin(TFT_SCLK, -1, TFT_MOSI, TFT_CS);
   tft.initR(INITR_MINI160x80);
-  tft.setRotation(3);  // Keep the orientation that worked on your display
+  tft.setRotation(3);
 
   showGreeting();
   delay(3000);
